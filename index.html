@@ -1152,7 +1152,7 @@ $$('.door[data-go]').forEach(a=>a.onclick=e=>{e.preventDefault();galRoom(a.datas
  wl.addEventListener('touchstart',()=>wl.classList.add('hold'),{passive:true});wl.addEventListener('touchend',()=>setTimeout(()=>wl.classList.remove('hold'),1500))}
 /* ボトル */
 /* ▼ 手紙の送り先：Googleスプレッドシートの「ウェブアプリのURL」をここに貼る（空のままなら送られません） */
-const BOTTLE_URL='';
+const BOTTLE_URL='https://script.google.com/macros/s/AKfycbxTk0WjHo8Pbh7OcJaazgPrsMq_snkwwHr2Qb3lsragn2eycpLg8TPuge1_7rIqFXY1bA/exec';
 {const K={soudan:['相談したいこと','例：はじめて50人くらいの大会を開きます。受付の流れを相談したいです。'],wish:['ほしいアプリ','例：観た映画の感想を、季節ごとに振り返れるアプリ']};
   const ta=$('#lta'),er=$('#lerr'),pp=$('#paper'),bt=$('#bt'),sea=$('#sea');let busy=false;
  const setK=k=>{$('#llab').textContent=K[k][0];ta.placeholder=K[k][1];$$('#lkind button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.k===k)))};
